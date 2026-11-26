@@ -27,7 +27,7 @@ class InputsTests(unittest.TestCase):
             for record in rows:
                 if "payload" in record:
                     self.assertIn(record["payload"], manifest["payloads"])
-        self.assertEqual(lengths, [11, 8])
+        self.assertEqual(lengths, [12, 8])
 
     def test_reader_rejects_backwards_clock(self):
         with tempfile.TemporaryDirectory() as directory:

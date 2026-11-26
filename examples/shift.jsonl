@@ -4,8 +4,9 @@
 {"time": 4, "kind": "erase_accept", "id": "e1", "drive": "A", "epoch": 7}
 {"time": 5, "kind": "erase_observed", "id": "e1", "drive": "A", "epoch": 7, "ranges": [[0, 8], [16, 24]], "proof": "p1"}
 {"time": 6, "kind": "read", "reader": "r1"}
+{"time": 6, "kind": "new_write", "drive": "A", "request": "n1", "proof": "p1", "start": 0, "payload": "new-content"}
 {"time": 7, "kind": "device_restart", "drive": "A", "new_epoch": 8}
-{"time": 8, "kind": "new_write", "drive": "A", "request": "n1", "proof": "p1", "start": 0, "payload": "new-content"}
+{"time": 8, "kind": "write_observed", "drive": "A", "request": "n1", "epoch": 8, "result": "durable", "start": 0, "payload": "new-content"}
 {"time": 10, "kind": "erase_observed", "id": "e1", "drive": "A", "epoch": 7, "ranges": [[8, 16]], "proof": "p2"}
 {"time": 12, "kind": "withdraw_proof", "proof": "p1", "drive": "A", "ranges": [[0, 8]]}
 {"time": 13, "kind": "new_read", "drive": "A", "request": "n1", "start": 0, "end": 8}
