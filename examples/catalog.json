@@ -1,0 +1,78 @@
+{
+  "inventory": {
+    "drives": {
+      "A": {
+        "bytes": 96,
+        "epoch": 7,
+        "erase_unit": 32,
+        "fine_unit": 8
+      },
+      "B": {
+        "bytes": 64,
+        "epoch": 4,
+        "erase_unit": 16,
+        "fine_unit": null
+      }
+    },
+    "allocated": [
+      {
+        "drive": "A",
+        "start": 0,
+        "payload": "leave",
+        "contract": "archive"
+      },
+      {
+        "drive": "A",
+        "start": 24,
+        "payload": "stay",
+        "contract": "records"
+      },
+      {
+        "drive": "A",
+        "start": 32,
+        "payload": "leave-more",
+        "contract": "archive"
+      },
+      {
+        "drive": "B",
+        "start": 0,
+        "payload": "on-b",
+        "contract": "records"
+      }
+    ],
+    "reuse_agreements": {
+      "helpdesk": {
+        "fine_erase_allowed": true
+      },
+      "external": {
+        "fine_erase_allowed": false
+      }
+    }
+  },
+  "payloads": {
+    "leave": {
+      "bytes": 24,
+      "sha256": "0f1b439598cff85cb10d6dc99db7b6c49b8a33e5501322f4b1e894ff882a0732"
+    },
+    "stay": {
+      "bytes": 8,
+      "sha256": "923f25fd885c13262df1e9dc05a1c37d87c306656e2b20583903a935f1e8552f"
+    },
+    "leave-more": {
+      "bytes": 40,
+      "sha256": "c43e35854fd330df99dbb057412ddb85b7eccf0256cec6352bc59ff91c9352e4"
+    },
+    "on-b": {
+      "bytes": 32,
+      "sha256": "ddd3c9e68bc7f05f01f584db9b1b4e27a0d1aa379a6bdcd6988235a515e94003"
+    },
+    "new-content": {
+      "bytes": 8,
+      "sha256": "e747d72b50d7d9c6a8bd5f898d595a5f801b26a9d4a7158ac535fa554099592f"
+    },
+    "empty-unit": {
+      "bytes": 8,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    }
+  }
+}

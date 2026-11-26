@@ -1,0 +1,8 @@
+{"time": 1, "kind": "reuse_request", "id": "n2", "drive": "A", "start": 0, "end": 32, "new_use": "external", "partial": false}
+{"time": 2, "kind": "move_request", "id": "m9", "drive": "A", "start": 24, "end": 32, "target": "B", "target_start": 32}
+{"time": 3, "kind": "move_observed", "id": "m9", "outcome": "bad", "payload": "stay"}
+{"time": 4, "kind": "erase_start", "id": "e2", "drive": "A", "epoch": 7, "start": 0, "end": 32, "method": "coarse"}
+{"time": 5, "kind": "move_observed", "id": "m9", "outcome": "verified", "payload": "stay"}
+{"time": 6, "kind": "erase_start", "id": "e3", "drive": "A", "epoch": 7, "start": 0, "end": 32, "method": "coarse"}
+{"time": 7, "kind": "erase_observed", "id": "e3", "drive": "A", "epoch": 7, "ranges": [[0, 32]], "proof": "p3"}
+{"time": 8, "kind": "new_read", "drive": "A", "request": "n2", "start": 0, "end": 8}
